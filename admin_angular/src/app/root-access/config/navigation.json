@@ -1,0 +1,16 @@
+{
+  "module": "RootAccess",
+  "enabledKey": "RootAccess",
+  "label": "Root access",
+  "groupKey": "root-access",
+  "icon": "shield",
+  "order": 190,
+  "items": [
+    {
+      "label": "Login som bruger",
+      "href": "/modules/rootaccess/login-as-user/index",
+      "resourceKey": "rootaccess.login-as-user",
+      "order": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "module": "Videos",
+  "enabledKey": "Videos",
+  "label": "Videoer",
+  "groupKey": "videos",
+  "icon": "image",
+  "order": 260,
+  "items": [
+    {
+      "label": "Videoer",
+      "href": "/modules/videos/videos/index",
+      "resourceKey": "videos.videos",
+      "order": 1
+    },
+    {
+      "label": "Playlister",
+      "href": "/modules/videos/playlists/index",
+      "resourceKey": "videos.playlists",
+      "order": 2
+    }
+  ]
+}

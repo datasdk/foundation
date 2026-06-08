@@ -1,0 +1,11 @@
+@if (resource(); as selected) {
+  <div class="page-actions">
+    @if (selected.supportsCreate !== false) {
+      <a class="button" [href]="selected.routeBase + '/create'">Opret {{ selected.label.toLowerCase() }}</a>
+    }
+  </div>
+
+  <app-resource-list [resource]="selected" />
+} @else {
+  <p class="empty-state">Siden findes ikke i modulkonfigurationen.</p>
+}

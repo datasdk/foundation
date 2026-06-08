@@ -1,0 +1,16 @@
+{
+  "module": "Wordpress",
+  "enabledKey": "Wordpress",
+  "label": "WordPress",
+  "groupKey": "wordpress",
+  "icon": "cart",
+  "order": 280,
+  "items": [
+    {
+      "label": "WooCommerce orders",
+      "href": "/modules/wordpress/woocommerce/index",
+      "resourceKey": "wordpress.woocommerce",
+      "order": 1
+    }
+  ]
+}

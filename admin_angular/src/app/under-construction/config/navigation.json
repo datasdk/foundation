@@ -1,0 +1,16 @@
+{
+  "module": "UnderConstruction",
+  "enabledKey": "UnderConstruction",
+  "label": "Under construction",
+  "groupKey": "under-construction",
+  "icon": "file",
+  "order": 250,
+  "items": [
+    {
+      "label": "Under construction",
+      "href": "/modules/underconstruction/under_construction/index",
+      "resourceKey": "underconstruction.under_construction",
+      "order": 1
+    }
+  ]
+}

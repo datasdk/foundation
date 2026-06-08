@@ -1,0 +1,22 @@
+{
+  "module": "Booking",
+  "enabledKey": "Booking",
+  "label": "Booking",
+  "groupKey": "booking",
+  "icon": "calendar",
+  "order": 20,
+  "items": [
+    {
+      "label": "Bookinger",
+      "href": "/modules/booking/bookable_bookings/index",
+      "resourceKey": "booking.bookable_bookings",
+      "order": 1
+    },
+    {
+      "label": "Konsulenter",
+      "href": "/modules/booking/consultants/index",
+      "resourceKey": "booking.consultants",
+      "order": 2
+    }
+  ]
+}

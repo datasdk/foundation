@@ -1,0 +1,106 @@
+@if (resource.supportsIndex === false) {
+  <section class="card empty-state">
+    {{ unsupportedText() }}
+  </section>
+} @else {
+  <div class="table-toolbar">
+    <div class="filters" aria-label="Filtre">
+      @if (resource.filters?.length) {
+        <button type="button" [class.active]="!activeFilter" (click)="applyFilter()">Alle {{ resource.pluralLabel.toLowerCase() }}</button>
+        @for (filter of resource.filters.slice(0, 5); track filter.key) {
+          <button type="button" [class.active]="activeFilter === filter.key" (click)="applyFilter(filter)">
+            {{ filter.label }}
+          </button>
+        }
+      }
+    </div>
+
+    <form class="search" (ngSubmit)="search()">
+      <input type="search" name="search" [(ngModel)]="searchTerm" [placeholder]="'Søg i ' + resource.pluralLabel.toLowerCase()">
+      <button type="submit" class="secondary">Søg {{ resource.pluralLabel.toLowerCase() }}</button>
+    </form>
+  </div>
+
+  @if (selectedCount()) {
+    <div class="bulk-actions">
+      <strong>{{ selectedCount() }} valgt</strong>
+      @if (resource.supportsDelete !== false) {
+        <button type="button" class="danger" (click)="bulkDelete()">Slet valgte {{ resource.pluralLabel.toLowerCase() }}</button>
+      }
+      @if (resource.supportsForceDelete) {
+        <button type="button" class="danger ghost" (click)="bulkDelete(true)">Force delete valgte {{ resource.pluralLabel.toLowerCase() }}</button>
+      }
+      @if (resource.supportsRestore) {
+        <button type="button" class="secondary" (click)="bulkRestore()">Gendan valgte {{ resource.pluralLabel.toLowerCase() }}</button>
+      }
+    </div>
+  }
+
+  @if (error()) {
+    <p class="error">{{ error() }}</p>
+  }
+
+  <div class="table-wrap card">
+    <table>
+      <thead>
+        <tr>
+          <th class="select-column">
+            <input type="checkbox" [checked]="allVisibleSelected()" (change)="toggleAll($event)" aria-label="Vælg alle rækker">
+          </th>
+          @for (column of resource.columns; track column) {
+            <th>
+              <button type="button" class="sort-button" (click)="sort(column)" [attr.aria-label]="'Sorter efter ' + column">
+                <span>{{ column }}</span>
+                @if (sortColumn === column) {
+                  <span class="sort-indicator">{{ sortDirection === 'asc' ? '↑' : '↓' }}</span>
+                }
+              </button>
+            </th>
+          }
+          <th class="actions">Handlinger</th>
+        </tr>
+      </thead>
+      <tbody>
+        @if (loading()) {
+          <tr>
+            <td [attr.colspan]="resource.columns.length + 2">Henter data</td>
+          </tr>
+        } @else if (rows().length) {
+          @for (row of rows(); track rowId(row) ?? $index) {
+            <tr>
+              <td class="select-column">
+                <input type="checkbox" [checked]="isSelected(row)" (change)="toggleRow(row, $event)" [attr.aria-label]="'Vælg ' + resource.label.toLowerCase()">
+              </td>
+              @for (column of resource.columns; track column) {
+                <td [title]="value(row, column)">{{ value(row, column) }}</td>
+              }
+              <td class="actions">
+                @if (resource.supportsEdit !== false && rowId(row)) {
+                  <a class="button secondary" [href]="resource.routeBase + '/edit/' + rowId(row)">Rediger {{ resource.label.toLowerCase() }}</a>
+                }
+                @if (resource.supportsDelete !== false) {
+                  <button class="danger" type="button" (click)="remove(row)">Slet {{ resource.label.toLowerCase() }}</button>
+                }
+                @if (resource.supportsForceDelete) {
+                  <button class="danger ghost" type="button" (click)="remove(row, true)">Force delete {{ resource.label.toLowerCase() }}</button>
+                }
+              </td>
+            </tr>
+          }
+        } @else {
+          <tr>
+            <td [attr.colspan]="resource.columns.length + 2">Ingen {{ resource.pluralLabel.toLowerCase() }} fundet.</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <div class="pagination">
+    <span>Side {{ meta().currentPage }} af {{ meta().lastPage }} · {{ meta().total }} i alt</span>
+    <div>
+      <button type="button" class="secondary" [disabled]="meta().currentPage <= 1" (click)="goToPage(meta().currentPage - 1)">Forrige side</button>
+      <button type="button" class="secondary" [disabled]="meta().currentPage >= meta().lastPage" (click)="goToPage(meta().currentPage + 1)">Næste side</button>
+    </div>
+  </div>
+}

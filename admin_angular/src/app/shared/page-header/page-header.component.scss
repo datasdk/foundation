@@ -1,0 +1,16 @@
+.page-heading {
+  display: grid;
+  gap: 0.1rem;
+}
+
+strong {
+  color: var(--text);
+  font-size: 1.15rem;
+  font-weight: 850;
+  line-height: 1.15;
+}
+
+span {
+  color: var(--muted);
+  font-size: 0.86rem;
+}

@@ -1,0 +1,46 @@
+{
+  "module": "Tasks",
+  "enabledKey": "Tasks",
+  "label": "Opgaver",
+  "groupKey": "tasks",
+  "icon": "shield",
+  "order": 230,
+  "items": [
+    {
+      "label": "Opgaver",
+      "href": "/modules/tasks/tasks/index",
+      "resourceKey": "tasks.tasks",
+      "order": 1
+    },
+    {
+      "label": "Matches",
+      "href": "/modules/tasks/matches/index",
+      "resourceKey": "tasks.matches",
+      "order": 2
+    },
+    {
+      "label": "Ratings",
+      "href": "/modules/tasks/ratings/index",
+      "resourceKey": "tasks.ratings",
+      "order": 3
+    },
+    {
+      "label": "Planlagte ratings",
+      "href": "/modules/tasks/ratings_schedules/index",
+      "resourceKey": "tasks.ratings_schedules",
+      "order": 4
+    },
+    {
+      "label": "Favoritter",
+      "href": "/modules/tasks/favorite/index",
+      "resourceKey": "tasks.favorite",
+      "order": 5
+    },
+    {
+      "label": "Chats",
+      "href": "/modules/tasks/chats/index",
+      "resourceKey": "tasks.chats",
+      "order": 6
+    }
+  ]
+}

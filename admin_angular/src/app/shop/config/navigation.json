@@ -1,0 +1,34 @@
+{
+  "module": "Shop",
+  "enabledKey": "Shop",
+  "label": "Shop",
+  "groupKey": "shop",
+  "icon": "cart",
+  "order": 200,
+  "items": [
+    {
+      "label": "Betingelser",
+      "href": "/modules/shop/terms/index",
+      "resourceKey": "shop.terms",
+      "order": 1
+    },
+    {
+      "label": "Kunder",
+      "href": "/modules/shop/customers/index",
+      "resourceKey": "shop.customers",
+      "order": 2
+    },
+    {
+      "label": "Ordrer",
+      "href": "/modules/shop/orders/index",
+      "resourceKey": "shop.orders",
+      "order": 3
+    },
+    {
+      "label": "Produkter",
+      "href": "/modules/shop/products/index",
+      "resourceKey": "shop.products",
+      "order": 4
+    }
+  ]
+}

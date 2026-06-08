@@ -1,0 +1,96 @@
+.resource-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.form-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: minmax(12rem, 17rem) minmax(0, 1fr);
+  min-height: 4.25rem;
+}
+
+.field-row + .field-row {
+  border-top: 1px solid var(--border);
+}
+
+.field-label {
+  align-items: center;
+  border-right: 1px solid var(--border);
+  color: var(--text);
+  display: flex;
+  font-weight: 750;
+  padding: 1rem 1.25rem;
+}
+
+.field-control {
+  align-items: center;
+  display: flex;
+  padding: 0.85rem 1rem;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  min-height: 2.55rem;
+  padding: 0.6rem 0.7rem;
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input[type='checkbox'] {
+  min-height: auto;
+  width: auto;
+}
+
+.checkbox-row .field-control {
+  justify-content: flex-start;
+}
+
+.error {
+  border-top: 1px solid var(--border);
+  color: var(--danger);
+  margin: 0;
+  padding: 1rem 1.25rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: flex-start;
+}
+
+.form-actions button,
+.form-actions .button {
+  min-height: 2.25rem;
+  padding: 0.5rem 0.8rem;
+}
+
+@media (max-width: 720px) {
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+
+  .field-label {
+    border-right: 0;
+    padding-bottom: 0.35rem;
+  }
+
+  .field-control {
+    padding-top: 0;
+  }
+
+  .form-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "module": "Chat",
+  "enabledKey": "Chat",
+  "label": "Chat",
+  "groupKey": "chat",
+  "icon": "mail",
+  "order": 40,
+  "items": [
+    {
+      "label": "Samtaler",
+      "href": "/modules/chat/conversations/index",
+      "resourceKey": "chat.conversations",
+      "order": 1
+    },
+    {
+      "label": "Chat-medlemmer",
+      "href": "/modules/chat/members/index",
+      "resourceKey": "chat.members",
+      "order": 2
+    }
+  ]
+}

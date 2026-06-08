@@ -1,0 +1,22 @@
+{
+  "module": "Statistics",
+  "enabledKey": "Statistics",
+  "label": "Statistik",
+  "groupKey": "statistics",
+  "icon": "file",
+  "order": 220,
+  "items": [
+    {
+      "label": "Statistik",
+      "href": "/modules/statistics/statistics/index",
+      "resourceKey": "statistics.statistics",
+      "order": 1
+    },
+    {
+      "label": "Stemmer",
+      "href": "/modules/statistics/vote/index",
+      "resourceKey": "statistics.vote",
+      "order": 2
+    }
+  ]
+}

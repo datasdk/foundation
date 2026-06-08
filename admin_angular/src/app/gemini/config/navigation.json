@@ -1,0 +1,16 @@
+{
+  "module": "Gemini",
+  "enabledKey": "Gemini",
+  "label": "Gemini",
+  "groupKey": "gemini",
+  "icon": "file",
+  "order": 100,
+  "items": [
+    {
+      "label": "Gemini",
+      "href": "/modules/gemini/gemini/index",
+      "resourceKey": "gemini.gemini",
+      "order": 1
+    }
+  ]
+}

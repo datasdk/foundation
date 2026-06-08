@@ -1,0 +1,22 @@
+{
+  "module": "Onboarding",
+  "enabledKey": "Onboarding",
+  "label": "Onboarding",
+  "groupKey": "onboarding",
+  "icon": "shield",
+  "order": 150,
+  "items": [
+    {
+      "label": "Onboarding",
+      "href": "/modules/onboarding/onboarding/index",
+      "resourceKey": "onboarding.onboarding",
+      "order": 1
+    },
+    {
+      "label": "Badges",
+      "href": "/modules/onboarding/badges/index",
+      "resourceKey": "onboarding.badges",
+      "order": 2
+    }
+  ]
+}

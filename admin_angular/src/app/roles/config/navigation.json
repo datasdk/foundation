@@ -1,0 +1,15 @@
+{
+  "module": "Roles",
+  "label": "Users",
+  "groupKey": "users",
+  "icon": "user",
+  "order": 10,
+  "items": [
+    {
+      "label": "Roller",
+      "href": "/roles/index",
+      "resourceKey": "roles",
+      "order": 2
+    }
+  ]
+}

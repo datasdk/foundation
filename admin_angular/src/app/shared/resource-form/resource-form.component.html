@@ -1,0 +1,46 @@
+@if (loading()) {
+  <p class="empty-state">Henter post</p>
+} @else {
+  <form class="resource-form" [formGroup]="form()" (ngSubmit)="submit()">
+    <section class="card form-card">
+      @for (field of resource.fields; track field.key) {
+        <div class="field-row" [class.checkbox-row]="field.type === 'boolean'">
+          <label class="field-label" [for]="field.key">{{ field.label }}</label>
+
+          <div class="field-control">
+            @switch (field.type) {
+              @case ('textarea') {
+                <textarea [id]="field.key" [formControl]="control(field)" rows="5"></textarea>
+              }
+              @case ('boolean') {
+                <input [id]="field.key" type="checkbox" [formControl]="control(field)">
+              }
+              @case ('json') {
+                <textarea [id]="field.key" [formControl]="control(field)" rows="7" spellcheck="false"></textarea>
+              }
+              @case ('select') {
+                <select [id]="field.key" [formControl]="control(field)">
+                  @for (option of field.options ?? []; track option.value) {
+                    <option [value]="option.value">{{ option.label }}</option>
+                  }
+                </select>
+              }
+              @default {
+                <input [id]="field.key" [type]="field.type" [formControl]="control(field)" [readonly]="field.readonly">
+              }
+            }
+          </div>
+        </div>
+      }
+
+      @if (error()) {
+        <p class="error">{{ error() }}</p>
+      }
+    </section>
+
+    <div class="form-actions">
+      <button type="submit" [disabled]="saving()">{{ saveLabel() }}</button>
+      <a class="button secondary" [href]="resource.routeBase + '/index'">Annuller</a>
+    </div>
+  </form>
+}

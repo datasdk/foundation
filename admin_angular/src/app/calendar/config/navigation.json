@@ -1,0 +1,16 @@
+{
+  "module": "Calendar",
+  "enabledKey": "Calendar",
+  "label": "Kalender",
+  "groupKey": "calendar",
+  "icon": "calendar",
+  "order": 30,
+  "items": [
+    {
+      "label": "Kalender",
+      "href": "/modules/calendar/calendar/index",
+      "resourceKey": "calendar.calendar",
+      "order": 1
+    }
+  ]
+}

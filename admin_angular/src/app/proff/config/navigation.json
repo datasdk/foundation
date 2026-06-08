@@ -1,0 +1,16 @@
+{
+  "module": "Proff",
+  "enabledKey": "Proff",
+  "label": "Proff",
+  "groupKey": "proff",
+  "icon": "building",
+  "order": 160,
+  "items": [
+    {
+      "label": "Virksomheder",
+      "href": "/modules/proff/companies/index",
+      "resourceKey": "proff.companies",
+      "order": 1
+    }
+  ]
+}

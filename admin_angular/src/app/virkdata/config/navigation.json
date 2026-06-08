@@ -1,0 +1,16 @@
+{
+  "module": "Virkdata",
+  "enabledKey": "Virkdata",
+  "label": "Virkdata",
+  "groupKey": "virkdata",
+  "icon": "search",
+  "order": 270,
+  "items": [
+    {
+      "label": "Søgning",
+      "href": "/modules/virkdata/search/index",
+      "resourceKey": "virkdata.search",
+      "order": 1
+    }
+  ]
+}

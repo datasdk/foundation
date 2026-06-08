@@ -1,0 +1,22 @@
+{
+  "module": "Media",
+  "enabledKey": "Media",
+  "label": "Media",
+  "groupKey": "media",
+  "icon": "image",
+  "order": 130,
+  "items": [
+    {
+      "label": "Billeder",
+      "href": "/modules/media/images/index",
+      "resourceKey": "media.images",
+      "order": 1
+    },
+    {
+      "label": "Medier",
+      "href": "/modules/media/media/index",
+      "resourceKey": "media.media",
+      "order": 2
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "module": "Categories",
+  "label": "Kategorier",
+  "groupKey": "categories",
+  "icon": "folder",
+  "order": 15,
+  "items": [
+    {
+      "label": "Kategorier",
+      "href": "/categories/index",
+      "resourceKey": "categories",
+      "order": 1
+    }
+  ]
+}

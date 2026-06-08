@@ -1,0 +1,22 @@
+{
+  "module": "Email",
+  "enabledKey": "Email",
+  "label": "Email",
+  "groupKey": "email",
+  "icon": "mail",
+  "order": 80,
+  "items": [
+    {
+      "label": "Emails",
+      "href": "/modules/email/emails/index",
+      "resourceKey": "email.emails",
+      "order": 1
+    },
+    {
+      "label": "Email-skabeloner",
+      "href": "/modules/email/templates/index",
+      "resourceKey": "email.templates",
+      "order": 2
+    }
+  ]
+}

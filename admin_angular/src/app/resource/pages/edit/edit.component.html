@@ -1,0 +1,5 @@
+@if (resource(); as selected) {
+  <app-resource-form [resource]="selected" [id]="id()" />
+} @else {
+  <p class="empty-state">Siden findes ikke i modulkonfigurationen.</p>
+}

@@ -1,0 +1,35 @@
+<div class="dashboard">
+  <section class="welcome-card">
+    <div class="welcome-icon"><app-icon name="dashboard" /></div>
+    <div>
+      <h1>{{ greeting() }}</h1>
+      <p>Her er overblikket over adminsystemets vigtigste data.</p>
+    </div>
+  </section>
+
+  <section class="card latest-users">
+    <div class="card-header">
+      <div>
+        <h2>Seneste brugere</h2>
+        <p>Maksimalt 5 brugere fra API'et.</p>
+      </div>
+      <a class="button secondary" href="/users/index">Vis flere brugere</a>
+    </div>
+
+    @if (users().length) {
+      <div class="user-list">
+        @for (user of users(); track user['id'] ?? user['email']) {
+          <article>
+            <div class="avatar">{{ displayName(user).slice(0, 1).toUpperCase() }}</div>
+            <div>
+              <strong>{{ displayName(user) }}</strong>
+              <span>{{ user['email'] }}</span>
+            </div>
+          </article>
+        }
+      </div>
+    } @else {
+      <p class="empty-state">Der blev ikke fundet brugere via det aktuelle API-endpoint.</p>
+    }
+  </section>
+</div>

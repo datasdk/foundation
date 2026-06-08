@@ -1,0 +1,29 @@
+<main class="login-page">
+  <section class="login-panel card">
+    <div class="brand-mark">D</div>
+    <h1>DATAS CMS Admin</h1>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <label>
+        <span>Email</span>
+        <input type="email" formControlName="email" autocomplete="email">
+      </label>
+
+      <label>
+        <span>Adgangskode</span>
+        <input type="password" formControlName="password" autocomplete="current-password">
+      </label>
+
+      <label class="check">
+        <input type="checkbox" formControlName="remember">
+        <span>Husk login</span>
+      </label>
+
+      @if (error()) {
+        <p class="error">{{ error() }}</p>
+      }
+
+      <button type="submit" [disabled]="loading()">{{ loading() ? 'Logger ind' : 'Log ind' }}</button>
+    </form>
+  </section>
+</main>

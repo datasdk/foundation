@@ -1,0 +1,16 @@
+{
+  "module": "Googlemaps",
+  "enabledKey": "Googlemaps",
+  "label": "Google Maps",
+  "groupKey": "googlemaps",
+  "icon": "file",
+  "order": 110,
+  "items": [
+    {
+      "label": "Adresser",
+      "href": "/modules/googlemaps/addresses/index",
+      "resourceKey": "googlemaps.addresses",
+      "order": 1
+    }
+  ]
+}

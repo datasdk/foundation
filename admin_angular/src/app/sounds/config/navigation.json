@@ -1,0 +1,22 @@
+{
+  "module": "Sounds",
+  "enabledKey": "Sounds",
+  "label": "Lyde",
+  "groupKey": "sounds",
+  "icon": "file",
+  "order": 210,
+  "items": [
+    {
+      "label": "Lyde",
+      "href": "/modules/sounds/sounds/index",
+      "resourceKey": "sounds.sounds",
+      "order": 1
+    },
+    {
+      "label": "Playlister",
+      "href": "/modules/sounds/playlists/index",
+      "resourceKey": "sounds.playlists",
+      "order": 2
+    }
+  ]
+}

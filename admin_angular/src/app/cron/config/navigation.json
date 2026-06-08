@@ -1,0 +1,22 @@
+{
+  "module": "Cron",
+  "enabledKey": "Cron",
+  "label": "Cron",
+  "groupKey": "cron",
+  "icon": "clock",
+  "order": 60,
+  "items": [
+    {
+      "label": "Jobs",
+      "href": "/modules/cron/jobs/index",
+      "resourceKey": "cron.jobs",
+      "order": 1
+    },
+    {
+      "label": "Fejlede jobs",
+      "href": "/modules/cron/failed_jobs/index",
+      "resourceKey": "cron.failed_jobs",
+      "order": 2
+    }
+  ]
+}

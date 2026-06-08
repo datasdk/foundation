@@ -1,0 +1,14 @@
+{
+  "module": "Dashboard",
+  "label": "Dashboard",
+  "groupKey": "dashboard",
+  "icon": "dashboard",
+  "order": 1,
+  "items": [
+    {
+      "label": "Dashboard",
+      "href": "/dashboard",
+      "order": 1
+    }
+  ]
+}

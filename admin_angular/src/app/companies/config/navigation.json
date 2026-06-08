@@ -1,0 +1,22 @@
+{
+  "module": "Companies",
+  "enabledKey": "Companies",
+  "label": "Virksomheder",
+  "groupKey": "companies",
+  "icon": "building",
+  "order": 50,
+  "items": [
+    {
+      "label": "Virksomheder",
+      "href": "/modules/companies/companies/index",
+      "resourceKey": "companies.companies",
+      "order": 1
+    },
+    {
+      "label": "Virksomhedsbrugere",
+      "href": "/modules/companies/users/index",
+      "resourceKey": "companies.users",
+      "order": 2
+    }
+  ]
+}

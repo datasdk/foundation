@@ -1,0 +1,16 @@
+{
+  "module": "Languages",
+  "enabledKey": "Languages",
+  "label": "Sprog",
+  "groupKey": "languages",
+  "icon": "file",
+  "order": 120,
+  "items": [
+    {
+      "label": "Sprog",
+      "href": "/modules/languages/languages/index",
+      "resourceKey": "languages.languages",
+      "order": 1
+    }
+  ]
+}

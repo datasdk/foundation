@@ -1,0 +1,16 @@
+{
+  "module": "Developer",
+  "enabledKey": "Developer",
+  "label": "Developer",
+  "groupKey": "developer",
+  "icon": "file",
+  "order": 70,
+  "items": [
+    {
+      "label": "API-manager",
+      "href": "/modules/developer/api/index",
+      "resourceKey": "developer.api",
+      "order": 1
+    }
+  ]
+}

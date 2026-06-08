@@ -1,0 +1,22 @@
+{
+  "module": "Teams",
+  "enabledKey": "Teams",
+  "label": "Teams",
+  "groupKey": "teams",
+  "icon": "users",
+  "order": 240,
+  "items": [
+    {
+      "label": "Teams",
+      "href": "/modules/teams/teams/index",
+      "resourceKey": "teams.teams",
+      "order": 1
+    },
+    {
+      "label": "Ansøgninger",
+      "href": "/modules/teams/applications/index",
+      "resourceKey": "teams.applications",
+      "order": 2
+    }
+  ]
+}

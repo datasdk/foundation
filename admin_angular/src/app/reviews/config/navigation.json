@@ -1,0 +1,22 @@
+{
+  "module": "Reviews",
+  "enabledKey": "Reviews",
+  "label": "Anmeldelser",
+  "groupKey": "reviews",
+  "icon": "shield",
+  "order": 180,
+  "items": [
+    {
+      "label": "Anmeldelsesbrugere",
+      "href": "/modules/reviews/users/index",
+      "resourceKey": "reviews.users",
+      "order": 1
+    },
+    {
+      "label": "Ratings",
+      "href": "/modules/reviews/ratings/index",
+      "resourceKey": "reviews.ratings",
+      "order": 2
+    }
+  ]
+}

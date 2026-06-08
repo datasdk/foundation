@@ -1,0 +1,15 @@
+{
+  "module": "Users",
+  "label": "Users",
+  "groupKey": "users",
+  "icon": "user",
+  "order": 10,
+  "items": [
+    {
+      "label": "Brugere",
+      "href": "/users/index",
+      "resourceKey": "users",
+      "order": 1
+    }
+  ]
+}

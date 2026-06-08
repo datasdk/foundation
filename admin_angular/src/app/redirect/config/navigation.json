@@ -1,0 +1,22 @@
+{
+  "module": "Redirect",
+  "enabledKey": "Redirect",
+  "label": "Redirects",
+  "groupKey": "redirect",
+  "icon": "file",
+  "order": 170,
+  "items": [
+    {
+      "label": "Redirects",
+      "href": "/modules/redirect/redirects/index",
+      "resourceKey": "redirect.redirects",
+      "order": 1
+    },
+    {
+      "label": "Device redirects",
+      "href": "/modules/redirect/device_redirects/index",
+      "resourceKey": "redirect.device_redirects",
+      "order": 2
+    }
+  ]
+}

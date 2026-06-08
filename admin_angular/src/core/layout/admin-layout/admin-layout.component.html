@@ -1,0 +1,76 @@
+<div class="admin-shell" [class.menu-open]="menuOpen()">
+  <aside class="sidebar" aria-label="Administration">
+    <a class="user-card" href="/dashboard" (click)="closeMenu()">
+      @if (auth.image()) {
+        <img [src]="auth.image()" alt="">
+      } @else {
+        <span class="avatar">{{ auth.initials() }}</span>
+      }
+      <span>
+        <strong>{{ auth.firstName() }}</strong>
+        <small>{{ auth.email() }}</small>
+      </span>
+    </a>
+
+    <nav class="nav">
+      @if (modules.loaded()) {
+        @for (group of modules.navigationGroups(); track group.key) {
+          <div class="nav-group" [class.active]="isGroupActive(group)">
+            <a class="nav-link" [href]="group.href" (click)="closeMenu()">
+              <span class="nav-icon"><app-icon [name]="iconFor(group.icon)" /></span>
+              <span>{{ group.label }}</span>
+            </a>
+
+            @if (shouldShowSubmenu(group)) {
+              <div class="nav-submenu">
+                @for (item of group.items; track item.href) {
+                  <a class="nav-sublink" [class.active]="isItemActive(item)" [href]="item.href" (click)="closeMenu()">
+                    {{ item.label }}
+                  </a>
+                }
+              </div>
+            }
+          </div>
+        }
+      }
+    </nav>
+  </aside>
+
+  @if (menuOpen()) {
+    <button class="scrim" type="button" aria-label="Luk menu" (click)="closeMenu()"></button>
+  }
+
+  <main class="main">
+    <header class="topbar">
+      <button class="menu-button secondary" type="button" aria-label="Åbn menu" (click)="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <app-page-header />
+
+      <button class="logout secondary" type="button" (click)="logout()">
+        <app-icon name="logout" />
+        <span>Log ud</span>
+      </button>
+    </header>
+
+    <section class="content">
+      <router-outlet />
+    </section>
+  </main>
+
+  @if (auth.isLoggingOut()) {
+    <div class="logout-overlay" role="status" aria-live="polite">
+      <div class="loader"></div>
+      <strong>Logger ud</strong>
+    </div>
+  }
+
+  @if (showScrollTop()) {
+    <button class="scroll-top" type="button" aria-label="Til toppen" (click)="scrollToTop()">
+      <app-icon name="chevron-up" />
+    </button>
+  }
+</div>

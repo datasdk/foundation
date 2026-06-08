@@ -1,0 +1,16 @@
+{
+  "module": "Crm",
+  "enabledKey": "Crm",
+  "label": "Users",
+  "groupKey": "users",
+  "icon": "user",
+  "order": 10,
+  "items": [
+    {
+      "label": "Users",
+      "href": "/modules/crm/users/index",
+      "resourceKey": "crm.users",
+      "order": 3
+    }
+  ]
+}

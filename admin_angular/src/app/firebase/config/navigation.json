@@ -1,0 +1,28 @@
+{
+  "module": "Firebase",
+  "enabledKey": "Firebase",
+  "label": "Firebase",
+  "groupKey": "firebase",
+  "icon": "bell",
+  "order": 90,
+  "items": [
+    {
+      "label": "Notifikationer",
+      "href": "/modules/firebase/notifications/index",
+      "resourceKey": "firebase.notifications",
+      "order": 1
+    },
+    {
+      "label": "Kladder",
+      "href": "/modules/firebase/drafts/index",
+      "resourceKey": "firebase.drafts",
+      "order": 2
+    },
+    {
+      "label": "Enheder",
+      "href": "/modules/firebase/devices/index",
+      "resourceKey": "firebase.devices",
+      "order": 3
+    }
+  ]
+}

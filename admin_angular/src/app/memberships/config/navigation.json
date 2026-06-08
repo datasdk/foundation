@@ -1,0 +1,22 @@
+{
+  "module": "Memberships",
+  "enabledKey": "Memberships",
+  "label": "Memberships",
+  "groupKey": "memberships",
+  "icon": "cart",
+  "order": 140,
+  "items": [
+    {
+      "label": "Planer",
+      "href": "/modules/memberships/plans/index",
+      "resourceKey": "memberships.plans",
+      "order": 1
+    },
+    {
+      "label": "Abonnementer",
+      "href": "/modules/memberships/subscriptions/index",
+      "resourceKey": "memberships.subscriptions",
+      "order": 2
+    }
+  ]
+}
